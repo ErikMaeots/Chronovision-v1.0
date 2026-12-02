@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use Chronovision, please cite the article below."
+title: "Chronovision"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/ErikMaeots/Chronovision-v1.0"
+authors:
+  - family-names: "Mäeots"
+    given-names: "Märt-Erik"
+preferred-citation:
+  type: article
+  title: "Chronobot: Deep learning guided time-resolved cryo-EM captures molecular choreography of RecA in homology search"
+  journal: "bioRxiv"
+  year: 2025
+  doi: "10.1101/2025.04.21.649820"
+  authors:
+    - family-names: "Mäeots"
+      given-names: "Märt-Erik"
+    - family-names: "Tupin"
+      given-names: "Simon"
+    - family-names: "Esfahani"
+      given-names: "Mohammad M. N."
+    - family-names: "Rodriguez Molina"
+      given-names: "Juan B."
+    - family-names: "Clapperton"
+      given-names: "Julie A."
+    - family-names: "Amin"
+      given-names: "Aran"
+    - family-names: "Imbert"
+      given-names: "Albane"
+    - family-names: "Enchev"
+      given-names: "Radoslav I."

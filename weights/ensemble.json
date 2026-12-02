@@ -1,0 +1,37 @@
+{
+  "format": "chronovision-ensemble-1",
+  "release": "Chronovision 1.0",
+  "members": [
+    {
+      "path": "member_0.pth",
+      "sha256": "90ecb5c646792df22792516ed175e13b9fcbf5b6843b2c44424712d4f86631d2"
+    },
+    {
+      "path": "member_1.pth",
+      "sha256": "30eee6505643040e6c3bf807e56f688d60618b00ed17a71fa3d375aa2299192b"
+    },
+    {
+      "path": "member_2.pth",
+      "sha256": "96aa122279193b5818f88d97c7ec0d0fa4f7afe42285e3ed9b8b35f37cdaea6f"
+    },
+    {
+      "path": "member_3.pth",
+      "sha256": "546113e46741f4d93f7fc2329eaa4de63f065d8daac411f0a80922557736efb2"
+    }
+  ],
+  "map_gate": 0.35,
+  "stats_gate": 0.325,
+  "validation": {
+    "w1_nm": 12.732338692002525,
+    "mae_nm": 59.45022506867686,
+    "dice": 0.6971307173658363,
+    "boundary_f1": 0.5786144417648758,
+    "area_ratio": 1.0615201003322492,
+    "false_ice_in_vacuum": 0.20437147814076914,
+    "false_ice_15_25nm_in_vacuum": 0.02937152982145314,
+    "false_ice_in_empty_square": 0.022333279700293293,
+    "bias_fused_nm": 26.299656578519894,
+    "score": 11.681230189444847,
+    "frames_per_square": 16
+  }
+}

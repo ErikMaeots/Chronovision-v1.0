@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.pth binary
+weights/ensemble.json -text
+weights/SHA256SUMS -text

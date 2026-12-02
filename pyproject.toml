@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronovision"
+version = "1.0.0"
+description = "Cryo-EM ice thickness of every grid square from high-speed camera recordings of plunge-frozen grids."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Märt-Erik Mäeots" }]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "opencv-python-headless>=4.8",
+  "matplotlib>=3.8",
+  "torch>=2.1",
+  "torchvision>=0.16",
+]
+
+[project.urls]
+Repository = "https://github.com/ErikMaeots/Chronovision-v1.0"
+Paper = "https://doi.org/10.1101/2025.04.21.649820"
+
+[project.scripts]
+chronovision-predict = "chronovision.predict:main"
+chronovision-stabilize = "chronovision.stabilize:main"
+chronovision-pair = "chronovision.dataset.pairing:main"
+chronovision-align = "chronovision.dataset.align:main"
+chronovision-export = "chronovision.dataset.export:main"
+chronovision-assemble = "chronovision.dataset.assemble:main"
+chronovision-train = "chronovision.training.train:main"
+chronovision-ensemble = "chronovision.training.ensemble:main"
+chronovision-evaluate = "chronovision.training.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["chronovision*"]
