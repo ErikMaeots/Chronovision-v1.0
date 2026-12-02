@@ -7,6 +7,7 @@ repository-code: "https://github.com/ErikMaeots/Chronovision-v1.0"
 authors:
   - family-names: "Mäeots"
     given-names: "Märt-Erik"
+    affiliation: "The Francis Crick Institute"
 preferred-citation:
   type: article
   title: "Chronobot: Deep learning guided time-resolved cryo-EM captures molecular choreography of RecA in homology search"

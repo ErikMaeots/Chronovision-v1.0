@@ -177,4 +177,4 @@ If you use Chronovision, please cite:
 
 ## License
 
-[MIT](LICENSE)
+Copyright © 2026 The Francis Crick Institute. Released under the [MIT License](LICENSE).
